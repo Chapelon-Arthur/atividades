@@ -1,35 +1,37 @@
-* {
-    padding: 0px;
-    margin: 0px;
-}
-
-
-
-
-
-
-.banner {
-    position: relative;
-    width: 100%;
-}
-
-
-.imagem-fundo {
-    width: 100%;
-    display: block;
-}
-
-
-.banner-texto {
-    font-size: 31px;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 100%;
-    color: white;
-    font-weight: bold;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+*{
     margin: 0;
-    text-align: center;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.container{
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    height: 100vh;
+}
+
+
+.container img{
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+/**/
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+    gap: none;
 }

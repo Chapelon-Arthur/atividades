@@ -1,80 +1,208 @@
-
+<!DOCTYPE html>
 <html lang="pt-BR">
-
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Imagem Tela Inteira</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lanchonete Sabor Vida</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{ 
+      background:#f5f5f5;
+    }
+
+    header{
+      background:#d62828;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      background:#222;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ffb703;
+    }
+
+    .banner{
+      height:400px;
+      background:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200') center/cover;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      text-align:center;
+    }
+
+    .banner h1{
+      font-size:55px;
+      background:rgba(0,0,0,0.6);
+      padding:20px;
+      border-radius:10px;
+    }
+
+    .container{
+      padding:50px 10%;
+    }
+
+    .titulo{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:35px;
+      color:#d62828;
+    }
+
+    .cards{
+      display:flex;
+      gap:30px;
+      flex-wrap:wrap;
+      justify-content:center;
+    }
+
+    .card{
+      background:white;
+      width:300px;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+      text-align:center;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+      color:#222;
+    }
+
+    .preco{
+      color:#d62828;
+      font-size:22px;
+      font-weight:bold;
+      margin:15px 0;
+    }
+
+    .btn{
+      display:inline-block;
+      background:#ffb703;
+      color:#222;
+      padding:10px 20px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#d62828;
+      color:white;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .banner h1{
+        font-size:35px;
+      }
+    }
+  </style>
 </head>
-
-
 <body>
-    <div class="banner">
 
+  <header>
+    <h1>Lanchonete Sabor Vida</h1>
+    <p>Os melhores lanches da cidade!</p>
+  </header>
 
-        <img src="https://images.unsplash.com/photo-1530179993576-0ae46f2a899b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Imagem" class="imagem-fundo">
-        <div class="banner-texto">
-            <h2> seja bem-vindo</h2>
-            <p> Cachoeiras</p>
-            <hr>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Cardápio</a>
+    <a href="#">Promoções</a>
+    <a href="#">Contato</a>
+  </nav>
 
+  <section class="banner">
+    <h1>Lanches<br>com Muito Sabor!</h1>
+  </section>
 
-           <p>
-Cachoeiras são quedas abruptas de água em rios ou riachos, formadas quando a água flui de uma rocha mais resistente para uma menos resistente. Com o tempo, a erosão cria um desnível que faz a água cair verticalmente. Saiba mais detalhes sobre como se formam e a diferença entre elas:
-</p>
+  <section class="container">
+    <h2 class="titulo">Cardápio</h2>
 
+    <div class="cards">
 
-<p>
- <strong>Como se formam?</strong>
-</p>
-
-
-<p>
- A formação de uma cachoeira ocorre quando a água atravessa camadas de rochas com diferentes níveis de dureza.
-</p>
-
-
-<p>
-<strong>1°</strong> Diferença de rochas: Uma camada de rocha mais dura fica no topo, enquanto uma rocha mais macia e desgastável fica embaixo.
-</p>
-
-
-<p>
-<strong>2°</strong> Erosão: A água e os sedimentos desgastam a rocha mais macia muito mais rápido que a dura.
-</p>
-
-
-<p>
-<strong>3°</strong> Queda: Isso cria um desnível, formando o penhasco onde o rio despenca.
-</p>
-
-
-<p>
-<strong>Tipos de quedas d'água</strong> Tecnicamente, nem toda queda d'água é classificada exatamente como "cachoeira". Elas se dividem em:
-</p>
-
-
-<p>
-<strong>Cachoeira:</strong> Queda direta e vertical, que ocorre sem muitos obstáculos na descida.
-</p>
-
-
-<p>
-<strong>Cascata:</strong> A água desce por degraus, declives ou escadarias de rochas, criando várias quedas menores.
-</p>
-
-
-<p>
-<strong>Catarata:</strong> : Quedas enormes que possuem um grande volume de água, formando uma parede contínua em formato de cortina.
-
-
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800" alt="Hambúrguer">
+        <div class="card-content">
+          <h3>X-Burguer Especial</h3>
+          <p>Pão artesanal, carne 180g e cheddar.</p>
+          <div class="preco">R$ 24,90</div>
+          <a href="#" class="btn">Pedir Agora</a>
         </div>
-    </div>
+      </div>
 
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800" alt="Pizza">
+        <div class="card-content">
+          <h3>Pizza Calabresa</h3>
+          <p>Muito queijo e calabresa especial.</p>
+          <div class="preco">R$ 39,90</div>
+          <a href="#" class="btn">Pedir Agora</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://receitas123.com/wp-content/uploads/2023/07/batata-frita-recheada.png" alt="Batata Frita">
+        <div class="card-content">
+          <h3>Batata Suprema</h3>
+          <p>Batata frita crocante com cheddar.</p>
+          <div class="preco">R$ 18,90</div>
+          <a href="#" class="btn">Pedir Agora</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Lanchonete Sabor & Grill - Todos os direitos reservados.</p>
+  </footer>
 
 </body>
-
-
 </html>
